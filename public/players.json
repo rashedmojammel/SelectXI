@@ -1,6 +1,6 @@
 [
   {
-    "player_image": "https://example.com/images/naim_sheikh.jpg",
+    "player_image": "https://pplx-res.cloudinary.com/image/upload/pplx_search_images/fc9b32ed659d018c6ffe64c22da8165cbbb79d7b.jpg",
     "player_name": "Mohammad Naim Sheikh",
     "player_country": "Bangladesh",
     "player_role": "Opening Batter",
@@ -9,7 +9,7 @@
     "player_price": "1.10 Crore BDT"
   },
   {
-    "player_image": "https://example.com/images/towhid_hridoy.jpg",
+    "player_image": "https://pplx-res.cloudinary.com/image/upload/pplx_search_images/16b7a32ec7dbd91da45040939eeb6a2ff768b690.jpg",
     "player_name": "Towhid Hridoy",
     "player_country": "Bangladesh",
     "player_role": "Batter",
@@ -18,7 +18,7 @@
     "player_price": "92 Lakh BDT"
   },
   {
-    "player_image": "https://example.com/images/litton_das.jpg",
+    "player_image": "https://pplx-res.cloudinary.com/image/upload/pplx_search_images/39b094b42aece4b7d627d9ab9ab2db2203dbf517.jpg",
     "player_name": "Litton Das",
     "player_country": "Bangladesh",
     "player_role": "Wicketkeeper Batter",
@@ -27,7 +27,7 @@
     "player_price": "70 Lakh BDT"
   },
   {
-    "player_image": "https://example.com/images/saifuddin.jpg",
+    "player_image": "https://pplx-res.cloudinary.com/image/upload/pplx_search_images/0e96758e00cd65d4d9060a7fd21fb5d58dee30f1.jpg",
     "player_name": "Mohammad Saifuddin",
     "player_country": "Bangladesh",
     "player_role": "All-rounder",
@@ -36,7 +36,7 @@
     "player_price": "68 Lakh BDT"
   },
   {
-    "player_image": "https://example.com/images/tanzim_sakib.jpg",
+    "player_image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Tanzim_Hasan_Sakib_in_2024.jpg",
     "player_name": "Tanzim Hasan Sakib",
     "player_country": "Bangladesh",
     "player_role": "Bowler",
@@ -45,7 +45,7 @@
     "player_price": "65 Lakh BDT"
   },
   {
-    "player_image": "https://example.com/images/nahid_rana.jpg",
+    "player_image": "https://pplx-res.cloudinary.com/image/upload/pplx_search_images/a3fa38415894e1340de1a6f42099216f499c5247.jpg",
     "player_name": "Nahid Rana",
     "player_country": "Bangladesh",
     "player_role": "Bowler",
@@ -54,7 +54,7 @@
     "player_price": "56 Lakh BDT"
   },
   {
-    "player_image": "https://example.com/images/shamim_hossain.jpg",
+    "player_image": null,
     "player_name": "Shamim Hossain",
     "player_country": "Bangladesh",
     "player_role": "All-rounder",
@@ -63,7 +63,7 @@
     "player_price": "56 Lakh BDT"
   },
   {
-    "player_image": "https://example.com/images/mithun.jpg",
+    "player_image": "https://pplx-res.cloudinary.com/image/upload/pplx_search_images/763616da0cd917dd7bd3f78d82f2e440a778e05c.jpg",
     "player_name": "Mohammad Mithun",
     "player_country": "Bangladesh",
     "player_role": "Wicketkeeper Batter",
@@ -72,7 +72,7 @@
     "player_price": "52 Lakh BDT"
   },
   {
-    "player_image": "https://example.com/images/habibur_sohan.jpg",
+    "player_image": null,
     "player_name": "Habibur Rahman Sohan",
     "player_country": "Bangladesh",
     "player_role": "Batter",
@@ -81,7 +81,7 @@
     "player_price": "50 Lakh BDT"
   },
   {
-    "player_image": "https://example.com/images/khaled_ahmed.jpg",
+    "player_image": "https://pplx-res.cloudinary.com/image/upload/pplx_search_images/2fdf861212e49688ea9e136d4f4b9e00f7782bb0.jpg",
     "player_name": "Khaled Ahmed",
     "player_country": "Bangladesh",
     "player_role": "Bowler",
@@ -90,7 +90,7 @@
     "player_price": "47 Lakh BDT"
   },
   {
-    "player_image": "https://example.com/images/yasir_ali.jpg",
+    "player_image": "https://pplx-res.cloudinary.com/image/upload/pplx_search_images/c2cc1d36ec4c543fb09638098c4124ff4b81056f.jpg",
     "player_name": "Yasir Ali",
     "player_country": "Bangladesh",
     "player_role": "Batter",
@@ -99,7 +99,7 @@
     "player_price": "44 Lakh BDT"
   },
   {
-    "player_image": "https://example.com/images/shoriful_islam.jpg",
+    "player_image": "https://pplx-res.cloudinary.com/image/upload/pplx_search_images/aa4e812bb6a835bc5a65c5036ac1ebcda08ad516.jpg",
     "player_name": "Shoriful Islam",
     "player_country": "Bangladesh",
     "player_role": "Bowler",

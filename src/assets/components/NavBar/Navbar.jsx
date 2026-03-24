@@ -6,7 +6,7 @@ import dolar from '../../../assets/Dollar.png'
 
 const Navbar = () => {
     return (
-    <div className="navbar bg-base-100 shadow-sm max-w-[1200px] mx-auto">
+    <div className="navbar max-w-[1200px] mx-auto">
   <div className="flex-1 ">
     <a className=" text-xl"> 
       <img className="w-[50px] h-[50px]" src={navBar}></img>

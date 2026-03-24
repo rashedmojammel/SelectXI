@@ -1,6 +1,6 @@
 @import "tailwindcss";
 @plugin "daisyui";
 
-body{
+[data-theme] {
   background-color: white;
 }
