@@ -1,12 +1,127 @@
-# React + Vite
+# 🏏 BPL Player Auction App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based cricket player auction application featuring Bangladesh Premier League (BPL) players. Users can browse available players, manage their coin balance, and build their dream team.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
 
-## Expanding the ESLint configuration
+> Coming soon...
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📸 Screenshots
+
+> Add screenshots here after deployment.
+
+---
+
+## ✨ Features
+
+- 🏏 Browse Bangladesh cricket players with stats and ratings
+- 💰 Manage virtual coin balance to bid on players
+- ✅ Select and track chosen players
+- 📱 Fully responsive design with Tailwind CSS + DaisyUI
+- ⚡ Fast and lightweight built with Vite
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|------------|---------|
+| React 18 | UI Framework |
+| Vite | Build Tool |
+| Tailwind CSS | Styling |
+| DaisyUI | UI Component Library |
+
+---
+
+## 📁 Project Structure
+
+```
+src/
+├── assets/
+│   ├── components/
+│   │   ├── NavBar/
+│   │   │   └── Navbar.jsx
+│   │   ├── AvailablePlayer/
+│   │   │   └── AvailablePlayer.jsx
+│   │   └── SelectedPlayer/
+│   │       └── SelectedPlayer.jsx
+│   ├── logo.png
+│   └── Dollar.png
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
+public/
+└── player.json
+```
+
+---
+
+## ⚙️ Getting Started
+
+### Prerequisites
+
+- Node.js v18+
+- npm or yarn
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/your-username/your-repo.git
+   cd your-repo
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server**
+   ```bash
+   npm run dev
+   ```
+
+4. **Open in browser**
+   ```
+   http://localhost:5173
+   ```
+
+---
+
+## 📦 Available Scripts
+
+| Command | Description |
+|---------|-------------|
+| `npm run dev` | Start development server |
+| `npm run build` | Build for production |
+| `npm run preview` | Preview production build |
+
+---
+
+## 📊 Player Data
+
+Player data is stored in `public/player.json` and includes:
+
+- Player name & country
+- Role (Batter, Bowler, All-rounder, Wicketkeeper)
+- Batting style
+- Rating (out of 100)
+- Price in BDT
+
+---
+
+## 🙌 Acknowledgements
+
+- Player images from [ESPNcricinfo](https://www.espncricinfo.com/)
+- Player data based on Bangladesh national cricket team
+
+---
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
