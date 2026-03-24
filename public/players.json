@@ -1,0 +1,110 @@
+[
+  {
+    "player_image": "https://example.com/images/naim_sheikh.jpg",
+    "player_name": "Mohammad Naim Sheikh",
+    "player_country": "Bangladesh",
+    "player_role": "Opening Batter",
+    "player_rating": 89,
+    "player_bating_style": "Left-hand bat",
+    "player_price": "1.10 Crore BDT"
+  },
+  {
+    "player_image": "https://example.com/images/towhid_hridoy.jpg",
+    "player_name": "Towhid Hridoy",
+    "player_country": "Bangladesh",
+    "player_role": "Batter",
+    "player_rating": 92,
+    "player_bating_style": "Right-hand bat",
+    "player_price": "92 Lakh BDT"
+  },
+  {
+    "player_image": "https://example.com/images/litton_das.jpg",
+    "player_name": "Litton Das",
+    "player_country": "Bangladesh",
+    "player_role": "Wicketkeeper Batter",
+    "player_rating": 91,
+    "player_bating_style": "Right-hand bat",
+    "player_price": "70 Lakh BDT"
+  },
+  {
+    "player_image": "https://example.com/images/saifuddin.jpg",
+    "player_name": "Mohammad Saifuddin",
+    "player_country": "Bangladesh",
+    "player_role": "All-rounder",
+    "player_rating": 86,
+    "player_bating_style": "Left-hand bat",
+    "player_price": "68 Lakh BDT"
+  },
+  {
+    "player_image": "https://example.com/images/tanzim_sakib.jpg",
+    "player_name": "Tanzim Hasan Sakib",
+    "player_country": "Bangladesh",
+    "player_role": "Bowler",
+    "player_rating": 87,
+    "player_bating_style": "Right-hand bat",
+    "player_price": "65 Lakh BDT"
+  },
+  {
+    "player_image": "https://example.com/images/nahid_rana.jpg",
+    "player_name": "Nahid Rana",
+    "player_country": "Bangladesh",
+    "player_role": "Bowler",
+    "player_rating": 88,
+    "player_bating_style": "Right-hand bat",
+    "player_price": "56 Lakh BDT"
+  },
+  {
+    "player_image": "https://example.com/images/shamim_hossain.jpg",
+    "player_name": "Shamim Hossain",
+    "player_country": "Bangladesh",
+    "player_role": "All-rounder",
+    "player_rating": 84,
+    "player_bating_style": "Left-hand bat",
+    "player_price": "56 Lakh BDT"
+  },
+  {
+    "player_image": "https://example.com/images/mithun.jpg",
+    "player_name": "Mohammad Mithun",
+    "player_country": "Bangladesh",
+    "player_role": "Wicketkeeper Batter",
+    "player_rating": 82,
+    "player_bating_style": "Right-hand bat",
+    "player_price": "52 Lakh BDT"
+  },
+  {
+    "player_image": "https://example.com/images/habibur_sohan.jpg",
+    "player_name": "Habibur Rahman Sohan",
+    "player_country": "Bangladesh",
+    "player_role": "Batter",
+    "player_rating": 83,
+    "player_bating_style": "Right-hand bat",
+    "player_price": "50 Lakh BDT"
+  },
+  {
+    "player_image": "https://example.com/images/khaled_ahmed.jpg",
+    "player_name": "Khaled Ahmed",
+    "player_country": "Bangladesh",
+    "player_role": "Bowler",
+    "player_rating": 81,
+    "player_bating_style": "Right-hand bat",
+    "player_price": "47 Lakh BDT"
+  },
+  {
+    "player_image": "https://example.com/images/yasir_ali.jpg",
+    "player_name": "Yasir Ali",
+    "player_country": "Bangladesh",
+    "player_role": "Batter",
+    "player_rating": 82,
+    "player_bating_style": "Right-hand bat",
+    "player_price": "44 Lakh BDT"
+  },
+  {
+    "player_image": "https://example.com/images/shoriful_islam.jpg",
+    "player_name": "Shoriful Islam",
+    "player_country": "Bangladesh",
+    "player_role": "Bowler",
+    "player_rating": 93,
+    "player_bating_style": "Left-hand bat",
+    "player_price": "44 Lakh BDT"
+  }
+]
