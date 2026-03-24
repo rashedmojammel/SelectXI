@@ -25,7 +25,7 @@ const AvailablePlayer = ({playerPromise}) => {
             playerData.map(player =>
                         <div className="card bg-base-100 w-96 shadow-sm p-4">
   <figure>
-    <img className = 'w-full'
+    <img className = 'w-full h-[200px] object-cover object-top'
       src={player.player_image}
       alt="Shoes" />
   </figure>
@@ -37,21 +37,21 @@ const AvailablePlayer = ({playerPromise}) => {
     <div className='flex justify-between border-b-1 border-gray-200 pb-2 '> 
         <div className='flex items-center '>
             <img className='w-[20px] h-[20px]' src={userFlag}></img>
-            <h3 className='ml-2 text-gray-500'>India</h3>
+            <h3 className='ml-2 text-gray-500'>{player.player_country}</h3>
         </div>
-        <button className='btn rounded-2xl bg-gray-100'>All Rounder</button>
+        <button className='btn rounded-2xl bg-gray-100'>{player.player_role}</button>
     </div>
     <div className='flex justify-between mt-2'>
         <span className='font-bold'>Rating</span>
-        <span className='text-gray-500'>5</span>
+        <span className='text-gray-500'>{player.player_rating}</span>
     </div>
     <div className='flex justify-between mt-2'>
-        <span className='font-bold'>Left hand bat</span>
+        <span className='font-bold'>{player.player_bating_style}</span>
         <span className='text-gray-500'>Right Hand bowl</span>
     </div>
     
     <div className='card-actions mt-4 justify-end items-center'>
-         <p className=' font-bold'>Price : $1500000</p>
+         <p className=' font-bold'>Price : ${player.player_price}</p>
         <button className="btn rounded-2xl">Choose Player</button>
     </div>
     

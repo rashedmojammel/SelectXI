@@ -4,6 +4,7 @@ import dolar from '../../../assets/Dollar.png'
 
 
 
+
 const Navbar = () => {
     return (
     <div className="navbar max-w-[1200px] mx-auto">
@@ -13,7 +14,13 @@ const Navbar = () => {
     </a>
   </div>
   <div className="flex space-x-2 items-center">
-    <span>6000000</span>
+    <ul className='flex space-x-3 text-gray-400'>
+        <li><a>Home</a></li>
+        <li><a>Fixture</a></li>
+        <li><a>Teams</a></li>
+        <li><a>Schedule</a></li>
+    </ul>
+    <span className='pl-15'>6000000</span>
     <span>Coins</span>
     <span><img src={dolar}></img></span>
   </div>
